@@ -1,0 +1,33 @@
+{
+ "n": 4906,
+ "name": "Residential Lighting Organizer",
+ "function": "residential lighting organizer with cards, collections, records and shared responsibilities",
+ "palette": "#50fa7b",
+ "layout": "studio",
+ "port": 49060,
+ "defaults": [
+  18.0,
+  4.5,
+  2.0,
+  7.0
+ ],
+ "result": [
+  13.5,
+  1.93,
+  18.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (lighting points)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M44 24 h32 l10 30 H34 Z M60 54 v22 M42 100 h36 M60 76 v24\" fill=\"none\" stroke=\"#50fa7b\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M26 40 l-8-6 M94 40 l8-6\" stroke=\"#50fa7b\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
